@@ -13,7 +13,7 @@ namespace_imports = [
     'device/motorola/fogos',
     'device/motorola/sm6375-common',
     'hardware/motorola',
-    'hardware/qcom-caf/sm6375-6.1',
+    'hardware/qcom/display',
     'vendor/motorola/sm6375-common',
 ]
 
