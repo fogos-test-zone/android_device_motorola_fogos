@@ -202,10 +202,3 @@ on moto-charger
     write /sys/bus/platform/devices/4804000.ufshc/auto_hibern8 5000
     #Enable UFS clock gating back
     write /sys/bus/platform/devices/4804000.ufshc/clkgate_enable 1
-
-# Blair Pro SKUs (higher GPU top level)
-on init && property:ro.boot.hardware.sku="XT2363-8"
-    setprop vendor.powerhal.config powerhint-blairpro.json
-
-on init && property:ro.boot.hardware.sku="XT2363-9"
-    setprop vendor.powerhal.config powerhint-blairpro.json

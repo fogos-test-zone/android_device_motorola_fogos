@@ -3,10 +3,6 @@
 # Soong namespaces: keep board modules ahead of inherited common modules.
 PRODUCT_SOONG_NAMESPACES += $(LOCAL_PATH)
 
-# Select the board power profile before the inherited common default.
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/power/powerhint.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint.json
-
 $(call inherit-product, device/motorola/sm6375-common/common.mk)
 
 # Dalvik heap, as on the tested fogos builds
@@ -62,10 +58,6 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/idc/uinput_nav.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput_nav.idc \
     $(LOCAL_PATH)/configs/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl \
     $(LOCAL_PATH)/configs/keylayout/uinput_nav.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput_nav.kl
-
-# Power
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/power/powerhint-blairpro.json:$(TARGET_COPY_OUT_VENDOR)/etc/powerhint-blairpro.json
 
 # NFC: the b and d SKUs have no NFC controller.
 $(foreach sku,b d, \
