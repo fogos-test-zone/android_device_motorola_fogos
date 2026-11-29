@@ -6,3 +6,13 @@ soong_namespace {
         "hardware/motorola",
     ],
 }
+
+cc_library_static {
+    name: "libpowerfeature-ext-fogos",
+    vendor: true,
+    srcs: ["power/powerfeature-ext.cpp"],
+    shared_libs: [
+        "libbase",
+        "vendor.aospa.power-V1-ndk",
+    ],
+}

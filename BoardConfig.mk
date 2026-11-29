@@ -36,6 +36,11 @@ ODM_MANIFEST_SKUS := b d dn n
 $(foreach sku,$(ODM_MANIFEST_SKUS), \
     $(eval ODM_MANIFEST_$(call to-upper,$(sku))_FILES := $(DEVICE_PATH)/sku/manifest_$(sku).xml))
 
+# Power
+TARGET_POWER_FEATURE_EXT_LIB := //$(DEVICE_PATH):libpowerfeature-ext-fogos
+TARGET_POWERHAL_MODE_EXT := $(DEVICE_PATH)/power/power-mode-ext.cpp
+
+include vendor/motorola/motocamera/BoardConfigMotoCamera.mk
 include vendor/motorola/fogos/BoardConfigVendor.mk
 # Sepolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor

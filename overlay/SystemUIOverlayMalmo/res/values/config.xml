@@ -28,4 +28,6 @@
     <dimen name="keyguard_carrier_text_margin">4dp</dimen>
 
     <dimen name="ongoing_appops_dot_min_padding">14dp</dimen>
+
+    <integer name="config_cpuTempDivider" translatable="false">1000</integer>
 </resources>
